@@ -1,0 +1,433 @@
+/* styles.css - Louis Center Dental */
+:root {
+  --primary: #2563eb;
+  --primary-light: #3b82f6;
+  --secondary: #f1f5f9;
+  --accent: #38bdf8;
+  --text: #1e293b;
+  --bg: #fff;
+  --gray: #e5e7eb;
+  --shadow: 0 2px 16px 0 rgba(30,41,59,0.07);
+  --radius: 12px;
+  --transition: 0.2s cubic-bezier(.4,0,.2,1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+  transition: background 0.3s;
+}
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+}
+.nav-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition);
+  position: relative;
+}
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--primary);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(120deg, var(--primary-light) 0%, var(--secondary) 100%);
+  padding: 100px 0 60px 0;
+  text-align: center;
+}
+.hero-content h1 {
+  font-size: 2.8rem;
+  color: var(--primary);
+  margin-bottom: 0.5em;
+}
+.tagline {
+  font-size: 1.2rem;
+  color: var(--text);
+  margin-bottom: 1em;
+}
+.value-prop {
+  font-size: 1.1rem;
+  color: var(--text);
+  margin-bottom: 2em;
+}
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+.btn {
+  padding: 0.75em 2em;
+  border-radius: var(--radius);
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), box-shadow var(--transition);
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  display: inline-block;
+}
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--accent);
+}
+.btn-secondary {
+  background: var(--secondary);
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+.btn-secondary:hover {
+  background: var(--primary-light);
+  color: #fff;
+}
+
+/* About Section */
+.about-section {
+  background: var(--bg);
+  padding: 70px 0;
+}
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  align-items: center;
+}
+.about-text {
+  flex: 1 1 350px;
+}
+.about-text h2 {
+  color: var(--primary);
+  margin-bottom: 0.5em;
+}
+.about-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5em 0 0 0;
+}
+.about-list li {
+  margin-bottom: 0.7em;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+}
+.about-img {
+  flex: 1 1 300px;
+  text-align: center;
+}
+.about-img img {
+  max-width: 320px;
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+/* Services Section */
+.services-section {
+  background: var(--secondary);
+  padding: 70px 0;
+}
+.services-section h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 2em;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2em;
+}
+.service-card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2em 1.5em;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.service-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 6px 32px 0 rgba(37,99,235,0.10);
+}
+.service-card h3 {
+  color: var(--primary);
+  margin-bottom: 1em;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.service-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.service-card li {
+  margin-bottom: 0.7em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.price {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.98em;
+}
+
+/* Technology Section */
+.technology-section {
+  background: var(--bg);
+  padding: 70px 0;
+}
+.tech-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  align-items: center;
+}
+.tech-img {
+  flex: 1 1 300px;
+  text-align: center;
+}
+.tech-img img {
+  max-width: 320px;
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.tech-text {
+  flex: 1 1 350px;
+}
+.tech-text h2 {
+  color: var(--primary);
+  margin-bottom: 0.5em;
+}
+.tech-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.5em 0 0 0;
+}
+.tech-list li {
+  margin-bottom: 0.7em;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+}
+
+/* Why Choose Us Section */
+.why-section {
+  background: var(--secondary);
+  padding: 70px 0;
+}
+.why-section h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 2em;
+}
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5em;
+}
+.why-card {
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.5em 1em;
+  font-weight: 600;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  transition: box-shadow var(--transition), transform var(--transition);
+}
+.why-card:hover {
+  box-shadow: 0 6px 32px 0 rgba(37,99,235,0.10);
+  transform: translateY(-4px) scale(1.02);
+}
+
+/* Contact Section */
+.contact-section {
+  background: var(--bg);
+  padding: 70px 0;
+}
+.contact-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  align-items: flex-start;
+}
+.contact-info {
+  flex: 1 1 300px;
+}
+.contact-info h2 {
+  color: var(--primary);
+  margin-bottom: 1em;
+}
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.contact-info li {
+  margin-bottom: 1em;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+}
+.contact-form {
+  flex: 1 1 350px;
+  background: var(--secondary);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2em 1.5em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+.contact-form label {
+  font-weight: 600;
+  color: var(--primary);
+}
+.contact-form input,
+.contact-form textarea {
+  border: 1px solid var(--gray);
+  border-radius: var(--radius);
+  padding: 0.7em;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #fff;
+  transition: border var(--transition);
+}
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1.5px solid var(--primary);
+  outline: none;
+}
+.form-message {
+  margin-top: 0.5em;
+  font-size: 0.98em;
+  color: var(--primary);
+  min-height: 1.2em;
+}
+
+/* Footer */
+.footer {
+  background: var(--primary);
+  color: #fff;
+  padding: 2em 0 1em 0;
+  text-align: center;
+}
+.footer-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  align-items: center;
+}
+.footer-logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+}
+.footer-tagline {
+  font-size: 1rem;
+  opacity: 0.85;
+}
+.footer-copy {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+/* Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s var(--transition), transform 0.7s var(--transition);
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .about-content, .tech-content, .contact-content {
+    flex-direction: column;
+    gap: 2.5em;
+    text-align: center;
+  }
+  .about-img img, .tech-img img {
+    margin: 0 auto;
+  }
+}
+@media (max-width: 600px) {
+  .nav-content {
+    flex-direction: column;
+    height: auto;
+    gap: 0.7em;
+    padding: 1em 0;
+  }
+  .nav-links {
+    gap: 1em;
+    flex-wrap: wrap;
+  }
+  .hero-section {
+    padding: 70px 0 40px 0;
+  }
+  .services-section, .about-section, .technology-section, .why-section, .contact-section {
+    padding: 40px 0;
+  }
+  .service-card, .why-card, .contact-form {
+    padding: 1.2em 0.7em;
+  }
+}
